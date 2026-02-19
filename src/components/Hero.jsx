@@ -49,13 +49,14 @@ function Hero() {
 </a>
 
 <a
-  href="https://www.linkedin.com/in/your-userhttps://www.linkedin.com/in/dhruv-567ba7286?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_appname/"
+  href="https://www.linkedin.com/in/dhruv-567ba7286/"
   target="_blank"
   rel="noopener noreferrer"
-  className="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg transition"
+  className="text-blue-500 hover:underline"
 >
-  Connect on LinkedIn
+  Connect with me on LinkedIn
 </a>
+
 
   </div>
 </section>
