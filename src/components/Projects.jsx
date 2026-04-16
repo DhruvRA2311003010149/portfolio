@@ -31,6 +31,7 @@ function Projects() {
           <div key={index} className="shadow-lg rounded-lg p-6 bg-white">
             
             <h3 className="text-black
+            
 ">
               {project.title}
             </h3>
